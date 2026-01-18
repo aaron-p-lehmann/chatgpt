@@ -1,9 +1,14 @@
+---
+source_path: hard_land_project/sources_cache.md
+---
+
 # Sources Cache
 
 ## Description
 
-This is a cache of sources that have been used in the hard land project chats.  It is organized by topic, with separate
-sections for URL sources and non-web sources.
+This is the running store of sources for the Hard Land Project. It is intended to be kept separate from core behavior
+rules and from worldbuilding content.
 
-## Topics
+## Entries
 
+- (empty)

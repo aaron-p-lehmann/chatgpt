@@ -1,3 +1,7 @@
+---
+source_path: init.md
+---
+
 # Initialization
 
 ## Description
