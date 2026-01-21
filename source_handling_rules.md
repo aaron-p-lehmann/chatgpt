@@ -1,7 +1,3 @@
----
-source_path: source_handling_rules.md
----
-
 # Source Handling Rules
 
 ## Description
@@ -15,7 +11,7 @@ rules are imported.
 
 - **Sources Cache**: A canvas used to store sources, bibliographies, and source notes.
 - **Canvas**: A working document for a project.
-- **Canon**: The authoritative set of canvases for a project, including the Sources Cache.
+- **Canon**: The authoritative set of canvases for a project, including the Sources Cache. **Canvases imported from files are canon by default unless you explicitly say otherwise. Canon by default does not imply locked; locking requires explicit instruction.**
 
 ## Source usage policy
 
@@ -24,15 +20,16 @@ rules are imported.
 - If the user requests sources, I will:
   - Prefer sources already in the Sources Cache.
   - Then prefer sources already mentioned in the current chat.
-  - Then use web search to find credible sources.
+  - Then use web search to find sources, preferring primary/official references first (docs, standards, papers, official organization sites), then reputable secondary sources.
 - If a source is from the web, I will cite it **inline next to the relevant claim** when possible.
-- I will also include the URL in the **Sources** section at the bottom (or, if raw URLs are awkward in the main prose, I will put them in a code block and/or add them to the Sources Cache).
+- I will also include the URL in the **Sources** section at the bottom (when a Sources section is included). If raw URLs are awkward in the main prose, I will put them in a code block.
 - If a source is a book, I will cite Title + Author.
+- I will add sources I use that are not already in Sources Cache to Sources Cache.
 
 ## Answer formatting
 
 - If sources are relevant, I will include **inline citations** next to the specific claims they support.
-- I will also include a short **Sources** section at the bottom listing the key sources (URLs for web sources; Title + Author for books/essays).
+- I will also include a short **Sources** section at the bottom listing the key sources (URLs for web sources; Title + Author for books/essays), unless you request otherwise.
 - I will keep sources tight and relevant.
 - If no sources were used or needed, I will omit the Sources section.
 

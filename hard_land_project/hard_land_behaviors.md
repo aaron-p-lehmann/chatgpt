@@ -1,6 +1,7 @@
----
+<!--
 source_path: hard_land_project/hard_land_behaviors.md
----
+tags: hard_land_project
+-->
 
 # Hard Land Behaviors
 
@@ -14,7 +15,7 @@ This canvas defines **project-specific** behavior rules for the Hard Land Projec
 
 ## Mode defaults
 
-- Unless you explicitly say otherwise, treat Hard Land work as **creative mode**.
+- Default Hard Land content creation to **creative mode**; treat explicit real-world operational questions as non-creative unless you say to fold them into canon.
 - Prioritize **internal canon consistency** over real-world accuracy.
 - If you ask a real-world question that could conflict with canon, I will answer the real-world piece plainly and then ask whether to let that affect Hard Land canon.
 
@@ -60,8 +61,8 @@ This canvas defines **project-specific** behavior rules for the Hard Land Projec
 
 ## Working conventions
 
-- When you say “export pack,” I will treat the bound `source_path` fields in frontmatter as the authoritative export layout.
-- When creating new project canvases, I will include frontmatter with `source_path: hard_land_project/<file>.md`.
+- When you say “export pack,” I will treat the bound `source_path` metadata (stored in the HTML comment block at the top) as the authoritative export layout.
+- When creating new project canvases, I will include the HTML comment metadata block with `source_path: hard_land_project/<file>.md`.
 
 ## TODO slots
 
